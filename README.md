@@ -1,6 +1,6 @@
 # currency-updater
 
-[![CI](https://github.com/OWNER/currency-updater/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/currency-updater/actions/workflows/ci.yml)
+[![CI](https://github.com/slimane-lakehal/currency-updater/actions/workflows/ci.yml/badge.svg)](https://github.com/slimane-lakehal/currency-updater/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![BigQuery](https://img.shields.io/badge/BigQuery-MERGE%20upsert-4285F4?logo=googlebigquery&logoColor=white)
